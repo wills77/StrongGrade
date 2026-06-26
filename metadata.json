@@ -1,0 +1,6 @@
+{
+  "name": "StrongGrade",
+  "description": "SaaS moderne et professionnel de gestion scolaire, calcul automatique des moyennes et génération de bulletins scolaires sécurisés.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
